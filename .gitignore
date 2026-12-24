@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Frontend build output
+dist/
+.vite/
+
+# Rust / Tauri build output (also lives outside the repo via scripts/tauri-run.mjs)
+src-tauri/target/
+src-tauri/gen/
+
+# Logs and local files
+*.log
+npm-debug.log*
+.env
+.env.*
+!.env.example
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*.log
